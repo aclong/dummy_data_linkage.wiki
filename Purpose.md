@@ -1,4 +1,4 @@
-# Purpose
+# Reverse journey matching for smartcard transaction data
 
 Enrich smartcard transaction data to assign bus stop locations and direction of travel to data. The data used in this example is generated from timetable data using the code in dummy_trans_from_tt.R
 

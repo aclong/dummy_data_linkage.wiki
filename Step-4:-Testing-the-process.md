@@ -1,0 +1,1 @@
+Once this process has assigned possible locations to the transaction I will compare the results against those with GPS data available. From here it will be possible to see how accurate and precise this method is. I can compare how the time chosen system works against the proportion of journey travelled, and see the cases in which this differs.

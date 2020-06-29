@@ -1,4 +1,4 @@
-The code for this step is in function_journey_dir_and_num_sql.R
+The code for this step is in [this code](https://github.com/aclong/dummy_data_linkage/blob/master/function_journey_dir_and_num_sql.R).
 
 As each transaction records the machine it was made on, grouping the transactions together by machine tracks the movement of this machine throughout out the day. As the transaction also records the operator code and the route number, these transactions can also be grouped by these details (machines can be used on more than one bus route throughout the day).
 

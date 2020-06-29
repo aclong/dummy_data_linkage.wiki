@@ -1,4 +1,4 @@
-Code for this step is in function_link_trans_to_tt.R
+Code for this step is in [this code](https://github.com/aclong/dummy_data_linkage/blob/master/function_link_trans_to_tt.R).
 
 The data are retrieved from a database using SQL, manipulated in R then results returned to an SQL database.
 
